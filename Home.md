@@ -12,7 +12,11 @@ Ladder<br>
 * start (Optional) - (timestamp) Labyrinth only: Timestamp of the ladder you want.
 
 ## Restrictions
-
+* limit - Min: 1, Max: 200.
+* offset - Min: 0, Max: 14999.
+* type - league (default), pvp, labyrinth=
+* difficulty - Standard (1), Cruel (2) or Merciless (3)
+* start - "2017-08-15T12:00:00.000Z" format
 # API definition
 
 ## 5 HTTP Methods used:
