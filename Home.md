@@ -2,14 +2,14 @@
 
 ## Entity
 Ladder<br>
-*id (Required) - (string) The id (name) of the league for the ladder you want to retrieve.
-*limit (Optional) - (int) Specifies the number of ladder entries to include. Default: 20, Max: 200.
-*offset (Optional) - (int) Specifies the offset to the first ladder entry to include. Default: 0.
-*type (Optional) - (string) Specifies the type of ladder, options: [league (default), pvp, labyrinth]
-*track (Optional) - (bool) Adds unique IDs for each character returned. These can be used when name conflicts occur. Default: true
-*accountName (Optional) - (string) League only: Filters by account name within the first 15000 results.
-*difficulty (Optional) - (string) labyrinth only: Standard (1), Cruel (2) or Merciless (3)
-*start (Optional) - (timestamp) Labyrinth only: Timestamp of the ladder you want.
+* id (Required) - (string) The id (name) of the league for the ladder you want to retrieve.
+* limit (Optional) - (int) Specifies the number of ladder entries to include. Default: 20, Max: 200.
+* offset (Optional) - (int) Specifies the offset to the first ladder entry to include. Default: 0.
+* type (Optional) - (string) Specifies the type of ladder, options: [league (default), pvp, labyrinth]
+* track (Optional) - (bool) Adds unique IDs for each character returned. These can be used when name conflicts occur. Default: true
+* accountName (Optional) - (string) League only: Filters by account name within the first 15000 results.
+* difficulty (Optional) - (string) labyrinth only: Standard (1), Cruel (2) or Merciless (3)
+* start (Optional) - (timestamp) Labyrinth only: Timestamp of the ladder you want.
 
 ## Restrictions
 
