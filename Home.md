@@ -26,7 +26,11 @@ GET get specific type of ladder - api.pathofexile.com/ladders/{{ID}}?type={{TYPE
 GET specific account details within the ladder api.pathofexile.com/ladders/{{ID}}?accountName={{ACCOUNT_ID}} <br>
 GET specific number of ladder entries. Default: 20, Max: 200. - api.pathofexile.com/ladders/{{ID}}?limit={{ENTRIES_COUNT}} <br>
 ## URI
-
+/ladders/{{ID}} <br>
+/ladders/{{ID}}?offset={{OFFSET_ID}}<br>
+/ladders/{{ID}}?type={{TYPE_NAME}}&difficulty={{DIFFICULTY_SETTING}} <br>
+/ladders/{{ID}}?accountName={{ACCOUNT_ID}} <br>
+/ladders/{{ID}}?limit={{ENTRIES_COUNT}} <br>
 # UI definition
 
 ## UI structure definition
