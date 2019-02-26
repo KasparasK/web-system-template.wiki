@@ -1,0 +1,1 @@
+[API Documentation](https://www.pathofexile.com/developer/docs/api-resources)
