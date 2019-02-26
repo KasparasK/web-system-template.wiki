@@ -36,3 +36,4 @@ GET specific number of ladder entries. Default: 20, Max: 200. - api.pathofexile.
 ## UI structure definition
 
 ## Views
+https://wireframe.cc/VqRdSw
