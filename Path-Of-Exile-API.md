@@ -34,6 +34,7 @@ GET specific number of ladder entries. Default: 20, Max: 200. - api.pathofexile.
 # UI definition
 
 ## UI structure definition
-
+Main window will have a table with some amount of players in the ladder displayed. It will be possible to search for a player by name, or change what players are displayed.<br>
+Hopefully it will be possible to click on a player in the table and view extended details
 ## Views
-https://wireframe.cc/VqRdSw
+https://wireframe.cc/VqRdSw<br>
