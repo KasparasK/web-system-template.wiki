@@ -38,3 +38,4 @@ Main window will have a table with some amount of players in the ladder displaye
 Hopefully it will be possible to click on a player in the table and view extended details
 ## Views
 https://wireframe.cc/VqRdSw<br>
+https://wireframe.cc/5cplxb
