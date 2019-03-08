@@ -3,20 +3,19 @@
 ## Entity
 Ladder<br>
 * id (Required) - (string) The id (name) of the league for the ladder you want to retrieve.
-* limit (Optional) - (int) Specifies the number of ladder entries to include. Default: 20, Max: 200.
-* offset (Optional) - (int) Specifies the offset to the first ladder entry to include. Default: 0.
 * type (Optional) - (string) Specifies the type of ladder, options: [league (default), pvp, labyrinth]
 * track (Optional) - (bool) Adds unique IDs for each character returned. These can be used when name conflicts occur. Default: true
 * accountName (Optional) - (string) League only: Filters by account name within the first 15000 results.
 * difficulty (Optional) - (string) labyrinth only: Standard (1), Cruel (2) or Merciless (3)
 * start (Optional) - (timestamp) Labyrinth only: Timestamp of the ladder you want.
+* image - display image based on character class
+* level - display character level
 
 ## Restrictions
-* limit - Min: 1, Max: 200.
-* offset - Min: 0, Max: 14999.
 * type - league (default), pvp, labyrinth=
 * difficulty - Standard (1), Cruel (2) or Merciless (3)
 * start - "2017-08-15T12:00:00.000Z" format
+* image - .png format
 # API definition
 
 ## 5 HTTP Methods used:
