@@ -9,7 +9,7 @@ Ladder<br>
 * difficulty (Optional) - (string) labyrinth only: Standard (1), Cruel (2) or Merciless (3)
 * start (Optional) - (timestamp) Labyrinth only: Timestamp of the ladder you want.
 * image - display image based on character class
-* level - display character level
+* level - display character level (1-100)
 
 ## Restrictions
 * type - league (default), pvp, labyrinth=
