@@ -21,7 +21,7 @@ Ladder<br>
 ## 4 HTTP Methods used:
 GET offset entries - api.pathofexile.com/ladders/{{ID}}?offset={{OFFSET_ID}}<br>
 GET get specific type of ladder - api.pathofexile.com/ladders/{{ID}}?type={{TYPE_NAME}}?offset={{OFFSET_ID}}&difficulty={{DIFFICULTY_SETTING}}<br>
-GET specific account details within the ladder api.pathofexile.com/ladders/{{ID}}?accountName={{ACCOUNT_ID}}?offset={{OFFSET_ID}}<br>
+GET specific account details within the ladder api.pathofexile.com/ladders/{{ID}}?accountName={{ACCOUNT_ID}}<br>
 GET specific number of ladder entries. Default: 20, Max: 200. - api.pathofexile.com/ladders/{{ID}}?limit={{ENTRIES_COUNT}}?offset={{OFFSET_ID}} <br>
 ## URI
 /ladders/{{ID}} <br>
