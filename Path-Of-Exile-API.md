@@ -15,7 +15,7 @@ Ladder<br>
 * type - league (default), pvp, labyrinth=
 * difficulty - Standard (1), Cruel (2) or Merciless (3)
 * start - "2017-08-15T12:00:00.000Z" format
-* image - .png format
+* image - URL
 # API definition
 
 ## 5 HTTP Methods used:
